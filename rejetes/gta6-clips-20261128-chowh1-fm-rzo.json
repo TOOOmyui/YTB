@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261128-chowh1-fm-rzo",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "InterestingSparklyKiwiFeelsBadMan-S4WIOgaY-YFM-rZo",
   "url": "https://www.twitch.tv/chowh1/clip/InterestingSparklyKiwiFeelsBadMan-S4WIOgaY-YFM-rZo",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-chowh1-fm-rzo.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-chowh1-fm-rzo.jpg",
- "cree": "2026-11-28T16:54:07+00:00"
+ "cree": "2026-11-28T16:54:07+00:00",
+ "motif": "accroche = titre de stream (« PSYCHOPATHE EN 120 FPS !TRADEREPUBLIC »), conduite de nuit sans moment",
+ "controle": {
+  "date": "2026-11-29T07:50:00+00:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }

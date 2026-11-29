@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261125-lewislefou-fx1qp",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "rejetée",
  "clip": {
   "id": "MoldyAnimatedWasabiDxAbomb-cAo2beD_DKF_X1qp",
   "url": "https://www.twitch.tv/lewislefou/clip/MoldyAnimatedWasabiDxAbomb-cAo2beD_DKF_X1qp",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261125/gta6-clips-20261125-lewislefou-fx1qp.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261125/gta6-clips-20261125-lewislefou-fx1qp.jpg",
- "cree": "2026-11-25T19:57:28+00:00"
+ "cree": "2026-11-25T19:57:28+00:00",
+ "motif": "accroche illisible (« SHERBATHUG LIFE GTA6 ») et moment sans action (simple conduite)",
+ "controle": {
+  "date": "2026-11-29T07:50:00+00:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }

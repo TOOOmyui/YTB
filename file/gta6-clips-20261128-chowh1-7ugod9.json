@@ -43,8 +43,9 @@
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-chowh1-7ugod9.jpg",
  "cree": "2026-11-28T07:48:56+00:00",
  "controle": {
-  "date": "2026-11-28T13:45:00+00:00",
+  "date": "2026-11-29T07:50:00+00:00",
   "agent": "clips",
-  "resultat": "ok"
+  "verdict": "ok",
+  "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
  }
 }

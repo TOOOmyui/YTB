@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261126/gta6-clips-20261126-wankilstudio-drlrcb.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261126/gta6-clips-20261126-wankilstudio-drlrcb.jpg",
- "cree": "2026-11-26T12:34:11+00:00"
+ "cree": "2026-11-26T12:34:11+00:00",
+ "controle": {
+  "date": "2026-11-29T07:50:00+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
+ }
 }

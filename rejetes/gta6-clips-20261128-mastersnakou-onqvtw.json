@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261128-mastersnakou-onqvtw",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "ArtisticFrigidDurianPupper-0SLnNPb7IvONqVTw",
   "url": "https://www.twitch.tv/mastersnakou/clip/ArtisticFrigidDurianPupper-0SLnNPb7IvONqVTw",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-mastersnakou-onqvtw.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-mastersnakou-onqvtw.jpg",
- "cree": "2026-11-28T22:48:00+00:00"
+ "cree": "2026-11-28T22:48:00+00:00",
+ "motif": "accroche = titre de stream (« WZBOT CLIP | [PS5PRO/60FPS]… »)",
+ "controle": {
+  "date": "2026-11-29T07:50:00+00:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }

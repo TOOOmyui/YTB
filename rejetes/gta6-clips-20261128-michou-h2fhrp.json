@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261128-michou-h2fhrp",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "AcceptableDeterminedWitchTheThing-mkCFx4aCy4h2fHrp",
   "url": "https://www.twitch.tv/michou/clip/AcceptableDeterminedWitchTheThing-mkCFx4aCy4h2fHrp",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-michou-h2fhrp.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261128/gta6-clips-20261128-michou-h2fhrp.jpg",
- "cree": "2026-11-28T16:54:07+00:00"
+ "cree": "2026-11-28T16:54:07+00:00",
+ "motif": "pas de jeu à l'écran : menu en pause, carte satellite réelle puis facecam seule",
+ "controle": {
+  "date": "2026-11-29T07:50:00+00:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }
