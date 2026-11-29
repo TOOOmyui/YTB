@@ -1,12 +1,12 @@
 {
  "id": "gta6-clips-20261129-chowh1-tl-rya",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "validée",
  "clip": {
   "id": "TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
   "url": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
   "titre_clip": "ejection de dernière minute",
-  "streamer": "chowh1",
+  "streamer": "Chowh1",
   "login": "chowh1",
   "clippeur": "chevvva",
   "vues": 269,
@@ -21,8 +21,8 @@
   "sous_titres": 3,
   "facecam": false
  },
- "titre_youtube": "ejection de dernière minute — chowh1 sur GTA 6",
- "description": "chowh1 en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA\nChaîne Twitch : https://www.twitch.tv/chowh1\nCrédit : chowh1 — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
+ "titre_youtube": "Éjection du jet à la dernière seconde — Chowh1 sur GTA 6",
+ "description": "Chowh1 en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA\nChaîne Twitch : https://www.twitch.tv/chowh1\nCrédit : Chowh1 — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
   "GTA VI",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-chowh1-tl-rya.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-chowh1-tl-rya.jpg",
- "cree": "2026-11-29T13:24:27+00:00"
+ "cree": "2026-11-29T13:24:27+00:00",
+ "controle": {
+  "date": "2026-11-29T13:50:00+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
+ }
 }

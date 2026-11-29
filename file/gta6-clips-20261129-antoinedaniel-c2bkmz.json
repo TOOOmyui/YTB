@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-antoinedaniel-c2bkmz",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "validée",
  "clip": {
   "id": "HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
   "url": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
@@ -21,7 +21,7 @@
   "sous_titres": 3,
   "facecam": false
  },
- "titre_youtube": "Garde la Monnaie — AntoineDaniel sur GTA 6",
+ "titre_youtube": "Fusillade et « garde la monnaie » — AntoineDaniel sur GTA 6",
  "description": "AntoineDaniel en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz\nChaîne Twitch : https://www.twitch.tv/antoinedaniel\nCrédit : AntoineDaniel — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-antoinedaniel-c2bkmz.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-antoinedaniel-c2bkmz.jpg",
- "cree": "2026-11-29T13:24:27+00:00"
+ "cree": "2026-11-29T13:24:27+00:00",
+ "controle": {
+  "date": "2026-11-29T13:50:00+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
+ }
 }

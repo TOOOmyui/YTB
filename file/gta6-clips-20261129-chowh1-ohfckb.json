@@ -1,12 +1,12 @@
 {
  "id": "gta6-clips-20261129-chowh1-ohfckb",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "validée",
  "clip": {
   "id": "TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
   "url": "https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
   "titre_clip": "en mode horrible",
-  "streamer": "chowh1",
+  "streamer": "Chowh1",
   "login": "chowh1",
   "clippeur": "chevvva",
   "vues": 280,
@@ -21,8 +21,8 @@
   "sous_titres": 20,
   "facecam": false
  },
- "titre_youtube": "en mode horrible — chowh1 sur GTA 6",
- "description": "chowh1 en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb\nChaîne Twitch : https://www.twitch.tv/chowh1\nCrédit : chowh1 — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
+ "titre_youtube": "Pick-up en mode horrible dans les jardins — Chowh1 sur GTA 6",
+ "description": "Chowh1 en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb\nChaîne Twitch : https://www.twitch.tv/chowh1\nCrédit : Chowh1 — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
   "GTA VI",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-chowh1-ohfckb.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-chowh1-ohfckb.jpg",
- "cree": "2026-11-29T13:24:27+00:00"
+ "cree": "2026-11-29T13:24:27+00:00",
+ "controle": {
+  "date": "2026-11-29T13:50:00+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
+ }
 }
