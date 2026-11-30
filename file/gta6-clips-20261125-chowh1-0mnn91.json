@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261125/gta6-clips-20261125-chowh1-0mnn91.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261125/gta6-clips-20261125-chowh1-0mnn91.jpg",
- "cree": "2026-11-25T09:51:49+00:00"
+ "cree": "2026-11-25T09:51:49+00:00",
+ "controle": {
+  "date": "2026-11-30T13:45:00+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "quota Metricool novembre épuisé (20/20) ; clip de plus de 90 h — publication manuelle par Thomas"
+ }
 }
