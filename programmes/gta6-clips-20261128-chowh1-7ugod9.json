@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261128-chowh1-7ugod9",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "YummySpineyCasetteGingerPower-HBz41UuNzg7ugOd9",
   "url": "https://www.twitch.tv/chowh1/clip/YummySpineyCasetteGingerPower-HBz41UuNzg7ugOd9",
@@ -47,5 +47,12 @@
   "agent": "clips",
   "verdict": "ok",
   "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
- }
+ },
+ "creneau": "2026-12-01T18:00:00+01:00",
+ "metricool_id": 447297759,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-6894497276418572172",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

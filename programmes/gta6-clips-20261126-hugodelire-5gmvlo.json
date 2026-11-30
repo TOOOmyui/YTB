@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261126-hugodelire-5gmvlo",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "AbnegateEnergeticButterCoolCat-n5V5YIgxb25gMvlO",
   "url": "https://www.twitch.tv/hugodelire/clip/AbnegateEnergeticButterCoolCat-n5V5YIgxb25gMvlO",
@@ -47,5 +47,12 @@
   "agent": "clips",
   "verdict": "ok",
   "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
- }
+ },
+ "creneau": "2026-12-01T21:00:00+01:00",
+ "metricool_id": 447297786,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=3169271195559871721",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-chowh1-tl-rya",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
   "url": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
@@ -31,7 +31,7 @@
   "best of GTA 6",
   "GTA 6 FR",
   "moments drôles GTA 6",
-  "chowh1"
+  "Chowh1"
  ],
  "hashtags": [
   "#GTA6",
@@ -47,5 +47,12 @@
   "agent": "clips",
   "verdict": "ok",
   "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
- }
+ },
+ "creneau": "2026-12-02T09:30:00+01:00",
+ "metricool_id": 447297829,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-5214134490078032883",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

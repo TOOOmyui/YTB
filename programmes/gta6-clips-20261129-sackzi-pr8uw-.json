@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-sackzi-pr8uw-",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "MuddyPricklyStorkCopyThis-TbUfutjjyJPr8UW-",
   "url": "https://www.twitch.tv/sackzi/clip/MuddyPricklyStorkCopyThis-TbUfutjjyJPr8UW-",
@@ -21,7 +21,7 @@
   "sous_titres": 0,
   "facecam": false
  },
- "titre_youtube": "Attention à la marche! — Sackzi sur GTA 6",
+ "titre_youtube": "Un pas de trop en haut de la tour — Sackzi sur GTA 6",
  "description": "Sackzi en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/sackzi/clip/MuddyPricklyStorkCopyThis-TbUfutjjyJPr8UW-\nChaîne Twitch : https://www.twitch.tv/sackzi\nCrédit : Sackzi — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-sackzi-pr8uw-.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261129/gta6-clips-20261129-sackzi-pr8uw-.jpg",
- "cree": "2026-11-29T21:46:54+00:00"
+ "cree": "2026-11-29T21:46:54+00:00",
+ "creneau": "2026-12-02T15:30:00+01:00",
+ "metricool_id": 447297996,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-1105203651606065298",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

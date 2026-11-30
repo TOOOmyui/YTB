@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-antoinedaniel-c2bkmz",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
   "url": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
@@ -47,5 +47,12 @@
   "agent": "clips",
   "verdict": "ok",
   "note": "quota Metricool épuisé (20/20 en novembre) — publication manuelle par Thomas"
- }
+ },
+ "creneau": "2026-12-01T09:30:00+01:00",
+ "metricool_id": 447297116,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-4704160901388350513",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
