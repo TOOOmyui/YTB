@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261130-anyme023-giyekt",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
   "url": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
@@ -21,7 +21,7 @@
   "sous_titres": 21,
   "facecam": false
  },
- "titre_youtube": "Anyme retente son saut à moto dans GTA VI — Anyme023 sur GTA 6",
+ "titre_youtube": "Saut à moto raté, il retente sa chance — Anyme023 sur GTA 6",
  "description": "Anyme023 en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt\nChaîne Twitch : https://www.twitch.tv/anyme023\nCrédit : Anyme023 — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261130/gta6-clips-20261130-anyme023-giyekt.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261130/gta6-clips-20261130-anyme023-giyekt.jpg",
- "cree": "2026-11-30T15:27:42+00:00"
+ "cree": "2026-11-30T15:27:42+00:00",
+ "creneau": "2026-12-02T18:00:00+01:00",
+ "metricool_id": 448971286,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=3016384981719009934",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
