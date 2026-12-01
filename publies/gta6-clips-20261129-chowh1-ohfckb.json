@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-chowh1-ohfckb",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
   "url": "https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
@@ -54,5 +54,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-01T12:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/-lrxnXaKNoA",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

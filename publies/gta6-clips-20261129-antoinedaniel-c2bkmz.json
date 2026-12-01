@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-antoinedaniel-c2bkmz",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
   "url": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
@@ -54,5 +54,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-01T09:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/7KXvL_e5SJA",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
