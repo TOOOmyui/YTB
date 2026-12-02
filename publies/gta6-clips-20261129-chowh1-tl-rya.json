@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-chowh1-tl-rya",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
   "url": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
@@ -54,5 +54,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-02T09:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/XqQuFDrdIv4",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
