@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261128-chowh1-7ugod9",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "YummySpineyCasetteGingerPower-HBz41UuNzg7ugOd9",
   "url": "https://www.twitch.tv/chowh1/clip/YummySpineyCasetteGingerPower-HBz41UuNzg7ugOd9",
@@ -54,5 +54,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-01T18:00:00+01:00",
+  "url": "https://www.youtube.com/shorts/G-QgqKm7sQ8",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261126-hugodelire-5gmvlo",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "AbnegateEnergeticButterCoolCat-n5V5YIgxb25gMvlO",
   "url": "https://www.twitch.tv/hugodelire/clip/AbnegateEnergeticButterCoolCat-n5V5YIgxb25gMvlO",
@@ -54,5 +54,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-01T21:00:00+01:00",
+  "url": "https://www.youtube.com/shorts/rj8-aMGCFyY",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
