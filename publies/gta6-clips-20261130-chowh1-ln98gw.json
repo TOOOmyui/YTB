@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261130-chowh1-ln98gw",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "DelightfulSilkyOilNotLikeThis-m-bDxYhm7lLN98GW",
   "url": "https://www.twitch.tv/chowh1/clip/DelightfulSilkyOilNotLikeThis-m-bDxYhm7lLN98GW",
@@ -48,5 +48,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-02T21:00:00+01:00",
+  "url": "https://www.youtube.com/shorts/vYdBJa0nkb8",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

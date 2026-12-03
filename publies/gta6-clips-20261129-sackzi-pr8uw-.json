@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261129-sackzi-pr8uw-",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "MuddyPricklyStorkCopyThis-TbUfutjjyJPr8UW-",
   "url": "https://www.twitch.tv/sackzi/clip/MuddyPricklyStorkCopyThis-TbUfutjjyJPr8UW-",
@@ -48,5 +48,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-02T15:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/HigWPA4q97o",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

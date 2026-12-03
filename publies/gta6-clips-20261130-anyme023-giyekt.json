@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261130-anyme023-giyekt",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
   "url": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
@@ -48,5 +48,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-02T18:00:00+01:00",
+  "url": "https://www.youtube.com/shorts/_NLDS2oV-LM",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
