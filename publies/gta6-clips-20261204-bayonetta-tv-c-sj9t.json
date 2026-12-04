@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261204-bayonetta-tv-c-sj9t",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "AnimatedSpineyGooseOptimizePrime-UfMvAdM-XCC-sj9t",
   "url": "https://www.twitch.tv/bayonetta_tv/clip/AnimatedSpineyGooseOptimizePrime-UfMvAdM-XCC-sj9t",
@@ -58,5 +58,13 @@
   "agent": "clips",
   "verdict": "ok",
   "note": "sous-titre « EST MÛL. » erroné sur un mot, reste correct"
+ },
+ "publication": {
+  "date": "2026-12-04T09:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/TTZHtGmDIUI",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
  }
 }
