@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261204-tonton-4cd45b",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "HelpfulRacyGazelleTwitchRaid-FD_EQoLTg14cd45b",
   "url": "https://www.twitch.tv/tonton/clip/HelpfulRacyGazelleTwitchRaid-FD_EQoLTg14cd45b",
@@ -21,7 +21,7 @@
   "sous_titres": 5,
   "facecam": false
  },
- "titre_youtube": "Le pare-choc tueur :D — Tonton sur GTA 6",
+ "titre_youtube": "Renversés par une voiture de police — Tonton sur GTA 6",
  "description": "Tonton en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/tonton/clip/HelpfulRacyGazelleTwitchRaid-FD_EQoLTg14cd45b\nChaîne Twitch : https://www.twitch.tv/tonton\nCrédit : Tonton — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,22 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-tonton-4cd45b.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-tonton-4cd45b.jpg",
- "cree": "2026-12-04T05:58:13+00:00"
+ "cree": "2026-12-04T05:58:13+00:00",
+ "creneau": "2026-12-04T12:30:00+01:00",
+ "metricool_id": 453707034,
+ "metricool_post": {
+  "id": 453707034,
+  "uuid": "4735085423450148542",
+  "media": "https://static.metricool.com/planner/202612/7683914-file-1731409443349373769.mp4"
+ },
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool",
+ "controle": {
+  "date": "2026-12-04T07:43:19+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "contrôle visuel ok"
+ }
 }

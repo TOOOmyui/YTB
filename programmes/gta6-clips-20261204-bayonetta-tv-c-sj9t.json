@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261204-bayonetta-tv-c-sj9t",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "AnimatedSpineyGooseOptimizePrime-UfMvAdM-XCC-sj9t",
   "url": "https://www.twitch.tv/bayonetta_tv/clip/AnimatedSpineyGooseOptimizePrime-UfMvAdM-XCC-sj9t",
@@ -21,7 +21,7 @@
   "sous_titres": 22,
   "facecam": false
  },
- "titre_youtube": "même en trottinette — Bayonetta_TV sur GTA 6",
+ "titre_youtube": "Balade en trottinette qui finit mal — Bayonetta_TV sur GTA 6",
  "description": "Bayonetta_TV en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/bayonetta_tv/clip/AnimatedSpineyGooseOptimizePrime-UfMvAdM-XCC-sj9t\nChaîne Twitch : https://www.twitch.tv/bayonetta_tv\nCrédit : Bayonetta_TV — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,22 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-bayonetta-tv-c-sj9t.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-bayonetta-tv-c-sj9t.jpg",
- "cree": "2026-12-04T05:58:13+00:00"
+ "cree": "2026-12-04T05:58:13+00:00",
+ "creneau": "2026-12-04T09:30:00+01:00",
+ "metricool_id": 453707128,
+ "metricool_post": {
+  "id": 453707128,
+  "uuid": "4288803012058170181",
+  "media": "https://static.metricool.com/planner/202612/7683914-file-7512129895745995941.mp4"
+ },
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool",
+ "controle": {
+  "date": "2026-12-04T07:43:19+00:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "sous-titre « EST MÛL. » erroné sur un mot, reste correct"
+ }
 }

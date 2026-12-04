@@ -244,5 +244,29 @@
   "plateformes": [
    "youtube"
   ]
+ },
+ {
+  "id": "gta6-clips-20261204-bayonetta-tv-c-sj9t",
+  "jour": "2026-12-04",
+  "creneau": "09:30",
+  "date": "2026-12-04T09:30:00+01:00",
+  "login": "bayonetta_tv",
+  "titre": "Balade en trottinette qui finit mal — Bayonetta_TV sur GTA 6",
+  "metricool_id": 453707128,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261204-tonton-4cd45b",
+  "jour": "2026-12-04",
+  "creneau": "12:30",
+  "date": "2026-12-04T12:30:00+01:00",
+  "login": "tonton",
+  "titre": "Renversés par une voiture de police — Tonton sur GTA 6",
+  "metricool_id": 453707034,
+  "plateformes": [
+   "youtube"
+  ]
  }
 ]

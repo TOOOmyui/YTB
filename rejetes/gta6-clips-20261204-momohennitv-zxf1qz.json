@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261204-momohennitv-zxf1qz",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "SoftKitschyGarageFrankerZ-XckQYdCUTCZxF1qz",
   "url": "https://www.twitch.tv/momohennitv/clip/SoftKitschyGarageFrankerZ-XckQYdCUTCZxF1qz",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-momohennitv-zxf1qz.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-momohennitv-zxf1qz.jpg",
- "cree": "2026-12-04T05:58:13+00:00"
+ "cree": "2026-12-04T05:58:13+00:00",
+ "motif": "moment incompréhensible (personnage immobile dans un appartement, rien ne se passe) et accroche = titre de stream générique « JE DECOUVRE GTA6 »",
+ "controle": {
+  "date": "2026-12-04T07:43:19+00:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }
