@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261205-sir-thomas-jnwsch",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "RefinedWiseAdminPeoplesChamp-qXTGsUOdJFjnWSch",
   "url": "https://www.twitch.tv/sir_thomas_/clip/RefinedWiseAdminPeoplesChamp-qXTGsUOdJFjnWSch",
@@ -56,5 +56,13 @@
  "controle": {
   "date": "2026-12-05T08:44:00+01:00",
   "resultat": "ok"
+ },
+ "publication": {
+  "date": "2026-12-05T09:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/Kt8OsfG-dTw",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
  }
 }
