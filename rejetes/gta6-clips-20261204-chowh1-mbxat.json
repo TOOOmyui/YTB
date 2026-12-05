@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261204-chowh1-mbxat",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "RelentlessLuckyWrenShazBotstix-UAPb_p6fwn_MBXAT",
   "url": "https://www.twitch.tv/chowh1/clip/RelentlessLuckyWrenShazBotstix-UAPb_p6fwn_MBXAT",
@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-chowh1-mbxat.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261204/gta6-clips-20261204-chowh1-mbxat.jpg",
- "cree": "2026-12-04T22:30:39+00:00"
+ "cree": "2026-12-04T22:30:39+00:00",
+ "motif": "accroche incrustée illisible/trompeuse : titre de stream « RUSH 1.000.000 $ EN 3H00 !VPN !SECRETLABS !HOLY » (commandes sponsors)",
+ "controle": {
+  "date": "2026-12-05T08:44:00+01:00",
+  "resultat": "rejet"
+ }
 }

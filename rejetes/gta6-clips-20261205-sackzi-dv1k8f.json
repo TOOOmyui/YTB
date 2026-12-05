@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261205-sackzi-dv1k8f",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "LittleArbitraryHumanAliens-5060DFv3p1DV1k8f",
   "url": "https://www.twitch.tv/sackzi/clip/LittleArbitraryHumanAliens-5060DFv3p1DV1k8f",
@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261205/gta6-clips-20261205-sackzi-dv1k8f.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261205/gta6-clips-20261205-sackzi-dv1k8f.jpg",
- "cree": "2026-12-05T04:23:05+00:00"
+ "cree": "2026-12-05T04:23:05+00:00",
+ "motif": "accroche incrustée illisible/trompeuse : titre de stream « 49% EN 130HMIAMI IRL DANS 500 SUBS » ; moment incompréhensible (chambre sombre)",
+ "controle": {
+  "date": "2026-12-05T08:44:00+01:00",
+  "resultat": "rejet"
+ }
 }
