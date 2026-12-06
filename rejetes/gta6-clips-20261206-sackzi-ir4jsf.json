@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261206-sackzi-ir4jsf",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "RepleteAntsyVultureM4xHeh-DLnfaa_UDAir4jSF",
   "url": "https://www.twitch.tv/sackzi/clip/RepleteAntsyVultureM4xHeh-DLnfaa_UDAir4jSF",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261206/gta6-clips-20261206-sackzi-ir4jsf.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261206/gta6-clips-20261206-sackzi-ir4jsf.jpg",
- "cree": "2026-12-06T03:56:54+00:00"
+ "cree": "2026-12-06T03:56:54+00:00",
+ "motif": "accroche illisible et trompeuse : titre de stream « 52% EN 147HMIAMI IRL DANS 500 SUBS » affiché à l'écran ; moment sans action lisible (simple trajet à moto)",
+ "controle": {
+  "date": "2026-12-06T07:45:00+00:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }
