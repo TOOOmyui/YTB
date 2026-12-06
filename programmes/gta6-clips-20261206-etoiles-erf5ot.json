@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261206-etoiles-erf5ot",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "FunLovelyDinosaurBabyRage-vlUOvsv9o0ERF5Ot",
   "url": "https://www.twitch.tv/etoiles/clip/FunLovelyDinosaurBabyRage-vlUOvsv9o0ERF5Ot",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261206/gta6-clips-20261206-etoiles-erf5ot.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261206/gta6-clips-20261206-etoiles-erf5ot.jpg",
- "cree": "2026-12-06T13:30:02+00:00"
+ "cree": "2026-12-06T13:30:02+00:00",
+ "creneau": "2026-12-06T18:00:00+01:00",
+ "metricool_id": 456399602,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-6954009745968642309",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

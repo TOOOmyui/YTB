@@ -280,5 +280,29 @@
   "plateformes": [
    "youtube"
   ]
+ },
+ {
+  "id": "gta6-clips-20261206-tonton-3d8dr5",
+  "jour": "2026-12-06",
+  "creneau": "15:30",
+  "date": "2026-12-06T15:30:00+01:00",
+  "login": "tonton",
+  "titre": "Un tigre surgit en plein casse — Tonton sur GTA 6",
+  "metricool_id": 456399576,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261206-etoiles-erf5ot",
+  "jour": "2026-12-06",
+  "creneau": "18:00",
+  "date": "2026-12-06T18:00:00+01:00",
+  "login": "etoiles",
+  "titre": "Un PNJ se bloque tout seul — Etoiles sur GTA 6",
+  "metricool_id": 456399602,
+  "plateformes": [
+   "youtube"
+  ]
  }
 ]
