@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261206-tonton-3d8dr5",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "MoistSuaveShrewYee-uZD2IgtTj-3d8dr5",
   "url": "https://www.twitch.tv/tonton/clip/MoistSuaveShrewYee-uZD2IgtTj-3d8dr5",
@@ -48,5 +48,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-06T15:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/hxfvKh_yUNs",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

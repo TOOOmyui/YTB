@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261206-etoiles-erf5ot",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "FunLovelyDinosaurBabyRage-vlUOvsv9o0ERF5Ot",
   "url": "https://www.twitch.tv/etoiles/clip/FunLovelyDinosaurBabyRage-vlUOvsv9o0ERF5Ot",
@@ -48,5 +48,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-06T18:00:00+01:00",
+  "url": "https://www.youtube.com/shorts/ZVPZjBFypN4",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
