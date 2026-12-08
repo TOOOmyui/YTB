@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261208-sir-thomas-rkczav",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
   "url": "https://www.twitch.tv/sir_thomas_/clip/FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
@@ -48,5 +48,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-08T09:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/a8-5kWGtodE",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
