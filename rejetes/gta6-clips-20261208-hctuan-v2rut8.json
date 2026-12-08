@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261208-hctuan-v2rut8",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "StrongZealousBillPeteZaroll-RKjPn-cKrVV2RUT8",
   "url": "https://www.twitch.tv/hctuan/clip/StrongZealousBillPeteZaroll-RKjPn-cKrVV2RUT8",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261208/gta6-clips-20261208-hctuan-v2rut8.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261208/gta6-clips-20261208-hctuan-v2rut8.jpg",
- "cree": "2026-12-08T05:02:01+00:00"
+ "cree": "2026-12-08T05:02:01+00:00",
+ "motif": "accroche trompeuse (titre de stream « ON S'APPROCHE DE LA FIN ») et moment incompréhensible : 30 s de conduite sur autoroute sans action",
+ "rejete_le": "2026-12-08T08:45:00+01:00"
 }

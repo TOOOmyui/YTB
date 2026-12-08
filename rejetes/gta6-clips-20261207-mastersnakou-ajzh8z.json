@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261207-mastersnakou-ajzh8z",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "DeliciousTardyScorpionCmonBruh-szlkJRSSnpajzh8z",
   "url": "https://www.twitch.tv/mastersnakou/clip/DeliciousTardyScorpionCmonBruh-szlkJRSSnpajzh8z",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261207/gta6-clips-20261207-mastersnakou-ajzh8z.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261207/gta6-clips-20261207-mastersnakou-ajzh8z.jpg",
- "cree": "2026-12-07T15:21:20+00:00"
+ "cree": "2026-12-07T15:21:20+00:00",
+ "motif": "accroche illisible : titre de stream « WzBot CLIP | [PS5Pro/60FPS] GTA 6: nouvelles découvertes »",
+ "rejete_le": "2026-12-08T08:45:00+01:00"
 }

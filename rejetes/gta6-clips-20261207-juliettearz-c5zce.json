@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261207-juliettearz-c5zce",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "UnsightlyBoxyAdminHassanChop-f49GzmuchnC5ZCE_",
   "url": "https://www.twitch.tv/juliettearz/clip/UnsightlyBoxyAdminHassanChop-f49GzmuchnC5ZCE_",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261207/gta6-clips-20261207-juliettearz-c5zce.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261207/gta6-clips-20261207-juliettearz-c5zce.jpg",
- "cree": "2026-12-07T15:21:20+00:00"
+ "cree": "2026-12-07T15:21:20+00:00",
+ "motif": "accroche illisible : titre de stream « Petit stream sur GTA VI - Chap3 61% (ep17) | !agon !holy !pr »",
+ "rejete_le": "2026-12-08T08:45:00+01:00"
 }

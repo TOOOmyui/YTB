@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261208-sir-thomas-rkczav",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
   "url": "https://www.twitch.tv/sir_thomas_/clip/FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
@@ -21,7 +21,7 @@
   "sous_titres": 32,
   "facecam": false
  },
- "titre_youtube": "Baston \"Sluurp Sluurrp Sluuurp\" ! — Sir_Thomas_ sur GTA 6",
+ "titre_youtube": "Dispute qui tourne à la baston — Sir_Thomas_ sur GTA 6",
  "description": "Sir_Thomas_ en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/sir_thomas_/clip/FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav\nChaîne Twitch : https://www.twitch.tv/sir_thomas_\nCrédit : Sir_Thomas_ — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261208/gta6-clips-20261208-sir-thomas-rkczav.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261208/gta6-clips-20261208-sir-thomas-rkczav.jpg",
- "cree": "2026-12-08T05:02:01+00:00"
+ "cree": "2026-12-08T05:02:01+00:00",
+ "creneau": "2026-12-08T09:30:00+01:00",
+ "metricool_id": 458949050,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-565874987848349463",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
