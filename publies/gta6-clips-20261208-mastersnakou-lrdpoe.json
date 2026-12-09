@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261208-mastersnakou-lrdpoe",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "NaiveInquisitiveGrouseRitzMitz-GiM6ibdLevLRDpoe",
   "url": "https://www.twitch.tv/mastersnakou/clip/NaiveInquisitiveGrouseRitzMitz-GiM6ibdLevLRDpoe",
@@ -56,5 +56,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-09T12:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/BG4_gG8pgCA",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
