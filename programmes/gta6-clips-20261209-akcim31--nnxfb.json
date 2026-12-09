@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261209-akcim31--nnxfb",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "SilkySavageIcecreamBleedPurple-WRfgxI2tzL-nnxfb",
   "url": "https://www.twitch.tv/akcim31/clip/SilkySavageIcecreamBleedPurple-WRfgxI2tzL-nnxfb",
@@ -21,7 +21,7 @@
   "sous_titres": 0,
   "facecam": false
  },
- "titre_youtube": "Le sauvetage secret de l'alien — AKCIM31 sur GTA 6",
+ "titre_youtube": "Il sauve un alien en secret — AKCIM31 sur GTA 6",
  "description": "AKCIM31 en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/akcim31/clip/SilkySavageIcecreamBleedPurple-WRfgxI2tzL-nnxfb\nChaîne Twitch : https://www.twitch.tv/akcim31\nCrédit : AKCIM31 — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,20 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261209/gta6-clips-20261209-akcim31--nnxfb.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261209/gta6-clips-20261209-akcim31--nnxfb.jpg",
- "cree": "2026-12-09T02:38:09+00:00"
+ "cree": "2026-12-09T02:38:09+00:00",
+ "creneau": {
+  "jour": "2026-12-09",
+  "heure": "15:30",
+  "date": "2026-12-09T14:30:00+00:00"
+ },
+ "metricool_id": 460433147,
+ "metricool_post": {
+  "id": 460433147,
+  "uuid": "-2966820738062794089",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-2966820738062794089"
+ },
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261208-mastersnakou-lrdpoe",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "NaiveInquisitiveGrouseRitzMitz-GiM6ibdLevLRDpoe",
   "url": "https://www.twitch.tv/mastersnakou/clip/NaiveInquisitiveGrouseRitzMitz-GiM6ibdLevLRDpoe",
@@ -21,7 +21,7 @@
   "sous_titres": 11,
   "facecam": false
  },
- "titre_youtube": "Y A RIEN QUI VA — MasterSnakou sur GTA 6",
+ "titre_youtube": "Un renard croisé au coin de la rue — MasterSnakou sur GTA 6",
  "description": "MasterSnakou en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/mastersnakou/clip/NaiveInquisitiveGrouseRitzMitz-GiM6ibdLevLRDpoe\nChaîne Twitch : https://www.twitch.tv/mastersnakou\nCrédit : MasterSnakou — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,20 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261208/gta6-clips-20261208-mastersnakou-lrdpoe.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261208/gta6-clips-20261208-mastersnakou-lrdpoe.jpg",
- "cree": "2026-12-08T16:45:33+00:00"
+ "cree": "2026-12-08T16:45:33+00:00",
+ "creneau": {
+  "jour": "2026-12-09",
+  "heure": "12:30",
+  "date": "2026-12-09T11:30:00+00:00"
+ },
+ "metricool_id": 460433127,
+ "metricool_post": {
+  "id": 460433127,
+  "uuid": "-8569865729152233589",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-8569865729152233589"
+ },
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
