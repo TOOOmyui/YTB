@@ -331,5 +331,29 @@
   "login": "akcim31",
   "titre": "Il sauve un alien en secret — AKCIM31 sur GTA 6",
   "metricool_id": 460433147
+ },
+ {
+  "id": "gta6-clips-20261210-maurineribeiro-w2-1bj",
+  "jour": "2026-12-10",
+  "creneau": "09:30",
+  "date": "2026-12-10T08:30:00+00:00",
+  "login": "maurineribeiro",
+  "titre": "Virée en bateau depuis le ponton — MaurineRibeiro sur GTA 6",
+  "metricool_id": 461995244,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261209-altair-bzjaza",
+  "jour": "2026-12-10",
+  "creneau": "12:30",
+  "date": "2026-12-10T11:30:00+00:00",
+  "login": "altair",
+  "titre": "Conduite de nuit en vue FPS — Altair sur GTA 6",
+  "metricool_id": 461995267,
+  "plateformes": [
+   "youtube"
+  ]
  }
 ]

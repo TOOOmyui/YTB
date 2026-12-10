@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261209-akcim31--nnxfb",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "SilkySavageIcecreamBleedPurple-WRfgxI2tzL-nnxfb",
   "url": "https://www.twitch.tv/akcim31/clip/SilkySavageIcecreamBleedPurple-WRfgxI2tzL-nnxfb",
@@ -56,5 +56,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-09T15:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/xfJT9804oGw",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

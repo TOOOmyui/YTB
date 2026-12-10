@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261209-altair-bzjaza",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "GentleTrappedNikudonFeelsBadMan-yYREGdWuniBZJAza",
   "url": "https://www.twitch.tv/altair/clip/GentleTrappedNikudonFeelsBadMan-yYREGdWuniBZJAza",
@@ -21,7 +21,7 @@
   "sous_titres": 7,
   "facecam": false
  },
- "titre_youtube": "Après avoir galéré à trouver le FPS mod ! GG l'artiste — Altair sur GTA 6",
+ "titre_youtube": "Conduite de nuit en vue FPS — Altair sur GTA 6",
  "description": "Altair en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/altair/clip/GentleTrappedNikudonFeelsBadMan-yYREGdWuniBZJAza\nChaîne Twitch : https://www.twitch.tv/altair\nCrédit : Altair — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,20 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261209/gta6-clips-20261209-altair-bzjaza.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261209/gta6-clips-20261209-altair-bzjaza.jpg",
- "cree": "2026-12-09T16:43:57+00:00"
+ "cree": "2026-12-09T16:43:57+00:00",
+ "creneau": {
+  "jour": "2026-12-10",
+  "heure": "12:30",
+  "date": "2026-12-10T11:30:00+00:00"
+ },
+ "metricool_id": 461995267,
+ "metricool_post": {
+  "id": 461995267,
+  "uuid": "-4536097535226134280",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-4536097535226134280"
+ },
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
