@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261209-altair-bzjaza",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "GentleTrappedNikudonFeelsBadMan-yYREGdWuniBZJAza",
   "url": "https://www.twitch.tv/altair/clip/GentleTrappedNikudonFeelsBadMan-yYREGdWuniBZJAza",
@@ -56,5 +56,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-10T12:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/FWKQlpWILJQ",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

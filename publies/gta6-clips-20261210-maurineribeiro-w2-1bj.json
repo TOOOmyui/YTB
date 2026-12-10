@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261210-maurineribeiro-w2-1bj",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "SullenPrettiestShieldSoonerLater-4gnNznX22gW2-1BJ",
   "url": "https://www.twitch.tv/maurineribeiro/clip/SullenPrettiestShieldSoonerLater-4gnNznX22gW2-1BJ",
@@ -56,5 +56,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2026-12-10T09:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/Ijzl0s2JSX4",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
