@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261211-tooflex-t8gc08",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "HelplessVastRaccoonMcaT-10TK-SgNPvt8GC08",
   "url": "https://www.twitch.tv/tooflex_/clip/HelplessVastRaccoonMcaT-10TK-SgNPvt8GC08",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-tooflex-t8gc08.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-tooflex-t8gc08.jpg",
- "cree": "2026-12-11T00:11:12+00:00"
+ "cree": "2026-12-11T00:11:12+00:00",
+ "motif": "Accroche trompeuse « Clip by inStreamly » (titre de bot, ne décrit rien) ; simple conduite de nuit sans moment notable",
+ "rejete_le": "2026-12-11T07:45:00Z"
 }

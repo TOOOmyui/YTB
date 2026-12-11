@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261211-tooflex-5830xr",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "SparklySassyNewtLitFam-hKwwq_UZjD5830XR",
   "url": "https://www.twitch.tv/tooflex_/clip/SparklySassyNewtLitFam-hKwwq_UZjD5830XR",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-tooflex-5830xr.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-tooflex-5830xr.jpg",
- "cree": "2026-12-11T00:11:12+00:00"
+ "cree": "2026-12-11T00:11:12+00:00",
+ "motif": "Pas de jeu à l'écran (écran « Manette déconnectée ») et accroche « Clip by inStreamly » trompeuse",
+ "rejete_le": "2026-12-11T07:45:00Z"
 }
