@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261212-gom4rt-gnurxu",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "validée",
  "clip": {
   "id": "SillyAnimatedJayDansGame-RBA7Q24Kx4GNuRxU",
   "url": "https://www.twitch.tv/gom4rt/clip/SillyAnimatedJayDansGame-RBA7Q24Kx4GNuRxU",
@@ -21,7 +21,7 @@
   "sous_titres": 11,
   "facecam": false
  },
- "titre_youtube": "dans le trou — Gom4rt sur GTA 6",
+ "titre_youtube": "Elle chute à moto et finit dans le trou — Gom4rt sur GTA 6",
  "description": "Gom4rt en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/gom4rt/clip/SillyAnimatedJayDansGame-RBA7Q24Kx4GNuRxU\nChaîne Twitch : https://www.twitch.tv/gom4rt\nCrédit : Gom4rt — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261212/gta6-clips-20261212-gom4rt-gnurxu.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261212/gta6-clips-20261212-gom4rt-gnurxu.jpg",
- "cree": "2026-12-12T07:44:29+00:00"
+ "cree": "2026-12-12T07:44:29+00:00",
+ "controle": {
+  "date": "2026-12-12T14:45:00+01:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "quota Metricool épuisé, à publier par Thomas"
+ }
 }
