@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261211-mastersnakou-fa6c08",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "EnchantingMistyLionNononoCat-3dyB7qIVZYFA6C08",
   "url": "https://www.twitch.tv/mastersnakou/clip/EnchantingMistyLionNononoCat-3dyB7qIVZYFA6C08",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-mastersnakou-fa6c08.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-mastersnakou-fa6c08.jpg",
- "cree": "2026-12-11T15:05:57+00:00"
+ "cree": "2026-12-11T15:05:57+00:00",
+ "motif": "accroche illisible et trompeuse : titre de stream incrusté (« WZBOT CLIP | GIVEAWAY GTA 6 & ON RÉACT AUX GAME AWARDS: QUI »)",
+ "rejete_le": "2026-12-12T07:42:15+00:00"
 }

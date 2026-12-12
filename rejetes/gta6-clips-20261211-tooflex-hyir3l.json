@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261211-tooflex-hyir3l",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "ZanySneakyStorkYouWHY-wpD7ODG7zBhyIR3l",
   "url": "https://www.twitch.tv/tooflex_/clip/ZanySneakyStorkYouWHY-wpD7ODG7zBhyIR3l",
@@ -41,5 +41,7 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-tooflex-hyir3l.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261211/gta6-clips-20261211-tooflex-hyir3l.jpg",
- "cree": "2026-12-11T15:05:57+00:00"
+ "cree": "2026-12-11T15:05:57+00:00",
+ "motif": "pas de jeu à l'écran : écran « Manette déconnectée » pendant tout le short ; accroche « Clip by inStreamly »",
+ "rejete_le": "2026-12-12T07:42:15+00:00"
 }
