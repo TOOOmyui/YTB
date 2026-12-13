@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261213-sackzi-2r3w9k",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "YawningNeighborlyDolphinKreygasm-WGk2F7Vt5H2r3w9K",
   "url": "https://www.twitch.tv/sackzi/clip/YawningNeighborlyDolphinKreygasm-WGk2F7Vt5H2r3w9K",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-sackzi-2r3w9k.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-sackzi-2r3w9k.jpg",
- "cree": "2026-12-13T00:08:09+00:00"
+ "cree": "2026-12-13T00:08:09+00:00",
+ "motif": "accroche = titre de stream (« SAUVEGARDE PERDU 175H!6000 MIAMI IRL BIENTOT »), trompeuse ; 8 premières secondes écran noir",
+ "controle": {
+  "date": "2026-12-13T08:50:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet",
+  "note": "accroche = titre de stream (« SAUVEGARDE PERDU 175H!6000 MIAMI IRL BIENTOT »), trompeuse ; 8 premières secondes écran noir"
+ }
 }

@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261213-helydia-yi9kdg",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "BreakableBlightedClipsdadBigBrother-bXFGBURzMiyi9kdG",
   "url": "https://www.twitch.tv/helydia/clip/BreakableBlightedClipsdadBigBrother-bXFGBURzMiyi9kdG",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-helydia-yi9kdg.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-helydia-yi9kdg.jpg",
- "cree": "2026-12-13T00:08:09+00:00"
+ "cree": "2026-12-13T00:08:09+00:00",
+ "motif": "pas de jeu à l'écran (facecam seule, discussion Xbox/PlayStation)",
+ "controle": {
+  "date": "2026-12-13T08:50:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet",
+  "note": "pas de jeu à l'écran (facecam seule, discussion Xbox/PlayStation)"
+ }
 }
