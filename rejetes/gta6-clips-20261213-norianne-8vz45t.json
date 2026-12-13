@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261213-norianne-8vz45t",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "AltruisticAmericanLampFrankerZ-Rz_5iZUWmJ8vz45t",
   "url": "https://www.twitch.tv/norianne/clip/AltruisticAmericanLampFrankerZ-Rz_5iZUWmJ8vz45t",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-norianne-8vz45t.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-norianne-8vz45t.jpg",
- "cree": "2026-12-13T13:28:44+00:00"
+ "cree": "2026-12-13T13:28:44+00:00",
+ "motif": "accroche incrustée = titre de stream (« WZBOT CLIP | ON CONTINUE LE CHAPITRE 3… »), tronquée et illisible ; aucun sous-titre",
+ "controle": {
+  "date": "2026-12-13T14:45:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet",
+  "note": "accroche incrustée = titre de stream (« WZBOT CLIP | ON CONTINUE LE CHAPITRE 3… »), tronquée et illisible ; aucun sous-titre"
+ }
 }

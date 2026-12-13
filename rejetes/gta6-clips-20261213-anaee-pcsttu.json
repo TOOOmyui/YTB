@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261213-anaee-pcsttu",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "ComfortableCoweringNikudonTheRinger-YSX5FVn_jipcSttU",
   "url": "https://www.twitch.tv/anaee/clip/ComfortableCoweringNikudonTheRinger-YSX5FVn_jipcSttU",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-anaee-pcsttu.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261213/gta6-clips-20261213-anaee-pcsttu.jpg",
- "cree": "2026-12-13T13:28:44+00:00"
+ "cree": "2026-12-13T13:28:44+00:00",
+ "motif": "quasi tout le short sur le menu pause (carte) avec facecam, pas de jeu à l'écran ; moment incompréhensible, sous-titres manifestement faux (« STO -PLAY. », « TROISIÈME KNACKY »)",
+ "controle": {
+  "date": "2026-12-13T14:45:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet",
+  "note": "quasi tout le short sur le menu pause (carte) avec facecam, pas de jeu à l'écran ; moment incompréhensible, sous-titres manifestement faux (« STO -PLAY. », « TROISIÈME KNACKY »)"
+ }
 }
