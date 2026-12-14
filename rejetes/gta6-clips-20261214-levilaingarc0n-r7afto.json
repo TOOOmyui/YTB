@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261214-levilaingarc0n-r7afto",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "AliveLachrymoseEmuDxAbomb-Ml8oFYW6FlR7AfTO",
   "url": "https://www.twitch.tv/levilaingarc0n/clip/AliveLachrymoseEmuDxAbomb-Ml8oFYW6FlR7AfTO",
@@ -41,5 +41,12 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261214/gta6-clips-20261214-levilaingarc0n-r7afto.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261214/gta6-clips-20261214-levilaingarc0n-r7afto.jpg",
- "cree": "2026-12-14T05:05:38+00:00"
+ "cree": "2026-12-14T05:05:38+00:00",
+ "motif": "accroche = titre de stream (« WzBot CLIP | MILLIONNAIRE… !p »), illisible/trompeuse",
+ "controle": {
+  "date": "2026-12-14T08:45:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet",
+  "note": "accroche = titre de stream (« WzBot CLIP | MILLIONNAIRE… !p »), illisible/trompeuse"
+ }
 }
