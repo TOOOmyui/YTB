@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261214-attachingboy-pkpktv",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "HappyMoistDuckPrimeMe-j1c1JDh2sfPkpKtV",
   "url": "https://www.twitch.tv/attachingboy/clip/HappyMoistDuckPrimeMe-j1c1JDh2sfPkpKtV",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261214/gta6-clips-20261214-attachingboy-pkpktv.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261214/gta6-clips-20261214-attachingboy-pkpktv.jpg",
- "cree": "2026-12-14T22:39:41+00:00"
+ "cree": "2026-12-14T22:39:41+00:00",
+ "motif": "accroche trompeuse (la « perquiz » se passe hors écran, on voit juste une marche en ville), sous-titres manifestement faux (« PAS'EST PARTI »)",
+ "controle": {
+  "date": "2026-12-15T08:45:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }

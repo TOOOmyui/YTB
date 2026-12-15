@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261214-attachingboy-iexcoz",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "RelentlessManlyMarrowMrDestructoid--hrJXO4LkxIEXcOz",
   "url": "https://www.twitch.tv/attachingboy/clip/RelentlessManlyMarrowMrDestructoid--hrJXO4LkxIEXcOz",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261214/gta6-clips-20261214-attachingboy-iexcoz.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261214/gta6-clips-20261214-attachingboy-iexcoz.jpg",
- "cree": "2026-12-14T22:39:41+00:00"
+ "cree": "2026-12-14T22:39:41+00:00",
+ "motif": "pas de jeu à l'écran (menu pause flou + alertes de sub), moment incompréhensible, accroche type titre de stream illisible",
+ "controle": {
+  "date": "2026-12-15T08:45:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }
