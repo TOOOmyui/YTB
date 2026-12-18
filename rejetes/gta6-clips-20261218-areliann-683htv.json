@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261218-areliann-683htv",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "BlushingEncouragingPterodactylTinyFace-aeiPmVv4-6683Htv",
   "url": "https://www.twitch.tv/areliann/clip/BlushingEncouragingPterodactylTinyFace-aeiPmVv4-6683Htv",
@@ -41,5 +41,11 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261218/gta6-clips-20261218-areliann-683htv.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261218/gta6-clips-20261218-areliann-683htv.jpg",
- "cree": "2026-12-18T12:44:53+00:00"
+ "cree": "2026-12-18T12:44:53+00:00",
+ "motif": "Accroche incrustée = titre de stream illisible (« | !Liquid !Link !p »), moment sans action (porte d'hôtel)",
+ "controle": {
+  "date": "2026-12-18T14:45:00+01:00",
+  "agent": "clips",
+  "verdict": "rejet"
+ }
 }
