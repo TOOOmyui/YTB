@@ -1,51 +1,51 @@
 {
-  "id": "gta6-clips-20261220-antoinedaniel-4pye0k",
-  "chaine": "gta6-clips",
-  "statut": "validée",
-  "clip": {
-    "id": "GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k",
-    "url": "https://www.twitch.tv/antoinedaniel/clip/GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k",
-    "titre_clip": "antoine confond une balle de golf avec une touriste",
-    "streamer": "AntoineDaniel",
-    "login": "antoinedaniel",
-    "clippeur": "arno_snow",
-    "vues": 472,
-    "duree": 19.7,
-    "langue": "fr",
-    "cree": "2026-12-19T18:32:54Z",
-    "score": 103.55,
-    "facecam": null
-  },
-  "montage": {
-    "duree": 19.8,
-    "sous_titres": 0,
-    "facecam": false
-  },
-  "titre_youtube": "Balle de golf ou touriste ? — AntoineDaniel sur GTA 6",
-  "description": "AntoineDaniel en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/antoinedaniel/clip/GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k\nChaîne Twitch : https://www.twitch.tv/antoinedaniel\nCrédit : AntoineDaniel — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
-  "tags": [
-    "GTA 6",
-    "GTA VI",
-    "Grand Theft Auto 6",
-    "clip Twitch",
-    "best of GTA 6",
-    "GTA 6 FR",
-    "moments drôles GTA 6",
-    "AntoineDaniel"
-  ],
-  "hashtags": [
-    "#GTA6",
-    "#Twitch",
-    "#Shorts"
-  ],
-  "categorie": "GAMING",
-  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261220/gta6-clips-20261220-antoinedaniel-4pye0k.mp4",
-  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261220/gta6-clips-20261220-antoinedaniel-4pye0k.jpg",
-  "cree": "2026-12-20T13:19:35+00:00",
-  "controle": {
-    "date": "2026-12-21T08:45:00+01:00",
-    "agent": "clips",
-    "verdict": "ok",
-    "note": "recontrôlé le 21/12 — quota Metricool décembre épuisé (20/20), publication manuelle par Thomas"
-  }
+ "id": "gta6-clips-20261220-antoinedaniel-4pye0k",
+ "chaine": "gta6-clips",
+ "statut": "validée",
+ "clip": {
+  "id": "GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k",
+  "url": "https://www.twitch.tv/antoinedaniel/clip/GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k",
+  "titre_clip": "antoine confond une balle de golf avec une touriste",
+  "streamer": "AntoineDaniel",
+  "login": "antoinedaniel",
+  "clippeur": "arno_snow",
+  "vues": 472,
+  "duree": 19.7,
+  "langue": "fr",
+  "cree": "2026-12-19T18:32:54Z",
+  "score": 103.55,
+  "facecam": null
+ },
+ "montage": {
+  "duree": 19.8,
+  "sous_titres": 0,
+  "facecam": false
+ },
+ "titre_youtube": "Balle de golf ou touriste ? — AntoineDaniel sur GTA 6",
+ "description": "AntoineDaniel en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/antoinedaniel/clip/GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k\nChaîne Twitch : https://www.twitch.tv/antoinedaniel\nCrédit : AntoineDaniel — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "clip Twitch",
+  "best of GTA 6",
+  "GTA 6 FR",
+  "moments drôles GTA 6",
+  "AntoineDaniel"
+ ],
+ "hashtags": [
+  "#GTA6",
+  "#Twitch",
+  "#Shorts"
+ ],
+ "categorie": "GAMING",
+ "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261220/gta6-clips-20261220-antoinedaniel-4pye0k.mp4",
+ "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261220/gta6-clips-20261220-antoinedaniel-4pye0k.jpg",
+ "cree": "2026-12-20T13:19:35+00:00",
+ "controle": {
+  "date": "2026-12-22T14:43:00+01:00",
+  "agent": "clips",
+  "verdict": "ok",
+  "note": "recontrôlé le 22/12 — jeu à l'écran, crédit twitch.tv/antoinedaniel présent ; quota Metricool décembre épuisé (20/20), publication manuelle par Thomas"
+ }
 }
