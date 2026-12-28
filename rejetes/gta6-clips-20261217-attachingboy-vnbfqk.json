@@ -1,7 +1,7 @@
 {
   "id": "gta6-clips-20261217-attachingboy-vnbfqk",
   "chaine": "gta6-clips",
-  "statut": "validée",
+  "statut": "rejetée",
   "clip": {
     "id": "BitterYawningChickenRaccAttack-lROVEeCNDcvnBFqK",
     "url": "https://www.twitch.tv/attachingboy/clip/BitterYawningChickenRaccAttack-lROVEeCNDcvnBFqK",
@@ -47,5 +47,6 @@
     "agent": "clips",
     "verdict": "ok",
     "note": "recontrôlé le 21/12 — quota Metricool décembre épuisé (20/20), publication manuelle par Thomas"
-  }
+  },
+  "motif": "fichier vidéo introuvable (release nettoyée, 404 au 28/12/2026) — non publié sous 96 h"
 }
