@@ -1,45 +1,50 @@
 {
- "id": "gta6-clips-20261229-sackzi-vg5-wc",
- "chaine": "gta6-clips",
- "statut": "montée",
- "clip": {
-  "id": "ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
-  "url": "https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
-  "titre_clip": "Et Jason, pendant ce temps...",
-  "streamer": "Sackzi",
-  "login": "sackzi",
-  "clippeur": "Grand_T",
-  "vues": 143,
-  "duree": 46,
-  "langue": "fr",
-  "cree": "2026-12-28T16:50:07Z",
-  "score": 33.01,
-  "facecam": null
- },
- "montage": {
-  "duree": 32.0,
-  "sous_titres": 0,
-  "facecam": false
- },
- "titre_youtube": "Et Jason, pendant ce temps — Sackzi sur GTA 6",
- "description": "Sackzi en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc\nChaîne Twitch : https://www.twitch.tv/sackzi\nCrédit : Sackzi — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
- "tags": [
-  "GTA 6",
-  "GTA VI",
-  "Grand Theft Auto 6",
-  "clip Twitch",
-  "best of GTA 6",
-  "GTA 6 FR",
-  "moments drôles GTA 6",
-  "Sackzi"
- ],
- "hashtags": [
-  "#GTA6",
-  "#Twitch",
-  "#Shorts"
- ],
- "categorie": "GAMING",
- "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-sackzi-vg5-wc.mp4",
- "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-sackzi-vg5-wc.jpg",
- "cree": "2026-12-29T09:36:07+00:00"
+  "id": "gta6-clips-20261229-sackzi-vg5-wc",
+  "chaine": "gta6-clips",
+  "statut": "validée",
+  "clip": {
+    "id": "ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
+    "url": "https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
+    "titre_clip": "Et Jason, pendant ce temps...",
+    "streamer": "Sackzi",
+    "login": "sackzi",
+    "clippeur": "Grand_T",
+    "vues": 143,
+    "duree": 46,
+    "langue": "fr",
+    "cree": "2026-12-28T16:50:07Z",
+    "score": 33.01,
+    "facecam": null
+  },
+  "montage": {
+    "duree": 32.0,
+    "sous_titres": 0,
+    "facecam": false
+  },
+  "titre_youtube": "Jason enchaîne la presse à cuisses — Sackzi sur GTA 6",
+  "description": "Sackzi en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc\nChaîne Twitch : https://www.twitch.tv/sackzi\nCrédit : Sackzi — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
+  "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto 6",
+    "clip Twitch",
+    "best of GTA 6",
+    "GTA 6 FR",
+    "moments drôles GTA 6",
+    "Sackzi"
+  ],
+  "hashtags": [
+    "#GTA6",
+    "#Twitch",
+    "#Shorts"
+  ],
+  "categorie": "GAMING",
+  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-sackzi-vg5-wc.mp4",
+  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-sackzi-vg5-wc.jpg",
+  "cree": "2026-12-29T09:36:07+00:00",
+  "controle": {
+    "date": "2026-12-29",
+    "par": "clips",
+    "note": "contrôlé, quota Metricool épuisé : publication manuelle par Thomas"
+  }
 }
