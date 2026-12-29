@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261228-hortyunderscore-7gnvrr",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "validée",
  "clip": {
   "id": "WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
   "url": "https://www.twitch.tv/hortyunderscore/clip/WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
@@ -21,7 +21,7 @@
   "sous_titres": 11,
   "facecam": false
  },
- "titre_youtube": "Le Jason d'Horty — HortyUnderscore sur GTA 6",
+ "titre_youtube": "Un selfie avec Jason — HortyUnderscore sur GTA 6",
  "description": "HortyUnderscore en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/hortyunderscore/clip/WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR\nChaîne Twitch : https://www.twitch.tv/hortyunderscore\nCrédit : HortyUnderscore — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261228/gta6-clips-20261228-hortyunderscore-7gnvrr.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261228/gta6-clips-20261228-hortyunderscore-7gnvrr.jpg",
- "cree": "2026-12-28T17:48:47+00:00"
+ "cree": "2026-12-28T17:48:47+00:00",
+ "controle": {
+  "date": "2026-12-29",
+  "par": "clips",
+  "note": "contrôlé, quota Metricool épuisé : publication manuelle par Thomas"
+ }
 }
