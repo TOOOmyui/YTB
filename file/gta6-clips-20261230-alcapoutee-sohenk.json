@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-alcapoutee-sohenk.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-alcapoutee-sohenk.jpg",
- "cree": "2026-12-30T06:25:37+00:00"
+ "cree": "2026-12-30T06:25:37+00:00",
+ "controle": {
+  "date": "2026-12-30",
+  "par": "clips",
+  "note": "contrôlé, quota Metricool épuisé (20/20 en décembre) : publication manuelle par Thomas"
+ }
 }

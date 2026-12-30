@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-babzzgg-uy33zk.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-babzzgg-uy33zk.jpg",
- "cree": "2026-12-29T18:00:32+00:00"
+ "cree": "2026-12-29T18:00:32+00:00",
+ "controle": {
+  "date": "2026-12-30",
+  "par": "clips",
+  "note": "contrôlé, quota Metricool épuisé (20/20 en décembre) : publication manuelle par Thomas"
+ }
 }
