@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261231-yann-fgen3y",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "ThankfulGoodChickenAMPEnergy-NtLLPtt7gzFgeN3Y",
   "url": "https://www.twitch.tv/yann/clip/ThankfulGoodChickenAMPEnergy-NtLLPtt7gzFgeN3Y",
@@ -41,5 +41,6 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-yann-fgen3y.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-yann-fgen3y.jpg",
- "cree": "2026-12-31T10:54:57+00:00"
+ "cree": "2026-12-31T10:54:57+00:00",
+ "motif": "accroche illisible : titre de stream (« Dernier Live de 2026 [-35% sur les subgifts] !12h… »), pas de moment identifiable"
 }

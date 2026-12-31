@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261231-alcapoutee-qw4p--",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "ProductiveSpikyRamenSmoocherZ-ggQ1tt1QRLqw4P--",
   "url": "https://www.twitch.tv/alcapoutee/clip/ProductiveSpikyRamenSmoocherZ-ggQ1tt1QRLqw4P--",
@@ -21,7 +21,7 @@
   "sous_titres": 6,
   "facecam": false
  },
- "titre_youtube": "La chance, j’ai de bons freins ! — Alcapoutee sur GTA 6",
+ "titre_youtube": "Freinage de justesse devant un camion — Alcapoutee sur GTA 6",
  "description": "Alcapoutee en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/alcapoutee/clip/ProductiveSpikyRamenSmoocherZ-ggQ1tt1QRLqw4P--\nChaîne Twitch : https://www.twitch.tv/alcapoutee\nCrédit : Alcapoutee — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,16 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-alcapoutee-qw4p--.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-alcapoutee-qw4p--.jpg",
- "cree": "2026-12-31T10:54:57+00:00"
+ "cree": "2026-12-31T10:54:57+00:00",
+ "creneau": {
+  "jour": "2027-01-02",
+  "heure": "18:00",
+  "date": "2027-01-02T17:00:00+00:00"
+ },
+ "metricool_id": 496157153,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-7691164711140438351",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
