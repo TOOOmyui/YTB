@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261230-ravusssss-rodo1p",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "YummyInspiringApePeanutButterJellyTime-lnwNBWAmrJroDo1P",
   "url": "https://www.twitch.tv/ravusssss/clip/YummyInspiringApePeanutButterJellyTime-lnwNBWAmrJroDo1P",
@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-ravusssss-rodo1p.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-ravusssss-rodo1p.jpg",
- "cree": "2026-12-30T21:23:48+00:00"
+ "cree": "2026-12-30T21:23:48+00:00",
+ "motif": "accroche illisible (titre de stream en capitales, faute) et moment incompréhensible",
+ "controle": {
+  "date": "2026-12-31",
+  "par": "clips"
+ }
 }

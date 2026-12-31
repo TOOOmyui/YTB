@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261229-squeezie-dsunov",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
   "url": "https://www.twitch.tv/squeezie/clip/AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
@@ -43,8 +43,19 @@
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-squeezie-dsunov.jpg",
  "cree": "2026-12-29T23:38:19+00:00",
  "controle": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "par": "clips",
-  "note": "contrôlé, quota Metricool épuisé (20/20 en décembre) : publication manuelle par Thomas"
- }
+  "note": "contrôlé et programmé (quota de janvier)"
+ },
+ "creneau": {
+  "jour": "2027-01-01",
+  "heure": "12:30",
+  "date": "2027-01-01T11:30:00+00:00"
+ },
+ "metricool_id": 495690836,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-17883216266378534",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

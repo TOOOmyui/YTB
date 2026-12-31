@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261228-hortyunderscore-7gnvrr",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
   "url": "https://www.twitch.tv/hortyunderscore/clip/WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
@@ -43,8 +43,19 @@
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261228/gta6-clips-20261228-hortyunderscore-7gnvrr.jpg",
  "cree": "2026-12-28T17:48:47+00:00",
  "controle": {
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "par": "clips",
-  "note": "contrôlé, quota Metricool épuisé : publication manuelle par Thomas"
- }
+  "note": "contrôlé et programmé (quota de janvier)"
+ },
+ "creneau": {
+  "jour": "2027-01-01",
+  "heure": "18:00",
+  "date": "2027-01-01T17:00:00+00:00"
+ },
+ "metricool_id": 495690873,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-1793425218190687394",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

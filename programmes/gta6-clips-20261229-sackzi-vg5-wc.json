@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261229-sackzi-vg5-wc",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
   "url": "https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
@@ -43,8 +43,19 @@
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261229/gta6-clips-20261229-sackzi-vg5-wc.jpg",
  "cree": "2026-12-29T09:36:07+00:00",
  "controle": {
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "par": "clips",
-  "note": "contrôlé, quota Metricool épuisé : publication manuelle par Thomas"
- }
+  "note": "contrôlé et programmé (quota de janvier)"
+ },
+ "creneau": {
+  "jour": "2027-01-02",
+  "heure": "12:30",
+  "date": "2027-01-02T11:30:00+00:00"
+ },
+ "metricool_id": 495690967,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=4608909643504043655",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

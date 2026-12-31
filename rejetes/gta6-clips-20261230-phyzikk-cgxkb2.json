@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261230-phyzikk-cgxkb2",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "StupidTiredTurnipWOOP-QHFmfWZ5rycgxKB2",
   "url": "https://www.twitch.tv/phyzikk/clip/StupidTiredTurnipWOOP-QHFmfWZ5rycgxKB2",
@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-phyzikk-cgxkb2.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-phyzikk-cgxkb2.jpg",
- "cree": "2026-12-30T21:23:48+00:00"
+ "cree": "2026-12-30T21:23:48+00:00",
+ "motif": "moment incompréhensible sans contexte (observation aux jumelles, rien ne se passe)",
+ "controle": {
+  "date": "2026-12-31",
+  "par": "clips"
+ }
 }

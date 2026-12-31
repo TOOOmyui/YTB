@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261230-sol-hms-ijrypb",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "SecretiveSquareDragonHeyGuys-Frt-dfLj_SijRypB",
   "url": "https://www.twitch.tv/sol_hms/clip/SecretiveSquareDragonHeyGuys-Frt-dfLj_SijRypB",
@@ -41,5 +41,10 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-sol-hms-ijrypb.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-sol-hms-ijrypb.jpg",
- "cree": "2026-12-30T15:09:35+00:00"
+ "cree": "2026-12-30T15:09:35+00:00",
+ "motif": "accroche = titre de stream (« !# », commandes de chat)",
+ "controle": {
+  "date": "2026-12-31",
+  "par": "clips"
+ }
 }

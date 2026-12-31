@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261230-alcapoutee-sohenk",
  "chaine": "gta6-clips",
- "statut": "validée",
+ "statut": "programmée",
  "clip": {
   "id": "SquareFrailDogBatChest-uE1PC_aJoFsoHeNK",
   "url": "https://www.twitch.tv/alcapoutee/clip/SquareFrailDogBatChest-uE1PC_aJoFsoHeNK",
@@ -43,8 +43,19 @@
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-alcapoutee-sohenk.jpg",
  "cree": "2026-12-30T06:25:37+00:00",
  "controle": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "par": "clips",
-  "note": "contrôlé, quota Metricool épuisé (20/20 en décembre) : publication manuelle par Thomas"
- }
+  "note": "contrôlé et programmé (quota de janvier)"
+ },
+ "creneau": {
+  "jour": "2027-01-01",
+  "heure": "09:30",
+  "date": "2027-01-01T08:30:00+00:00"
+ },
+ "metricool_id": 495690167,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=6815083161104304385",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }

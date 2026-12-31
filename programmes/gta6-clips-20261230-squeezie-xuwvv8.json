@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261230-squeezie-xuwvv8",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8",
   "url": "https://www.twitch.tv/squeezie/clip/FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8",
@@ -21,7 +21,7 @@
   "sous_titres": 0,
   "facecam": false
  },
- "titre_youtube": "Tout ça pour ça ?? — Squeezie sur GTA 6",
+ "titre_youtube": "Balade à moto qui finit dans l'eau — Squeezie sur GTA 6",
  "description": "Squeezie en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/squeezie/clip/FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8\nChaîne Twitch : https://www.twitch.tv/squeezie\nCrédit : Squeezie — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,21 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-squeezie-xuwvv8.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261230/gta6-clips-20261230-squeezie-xuwvv8.jpg",
- "cree": "2026-12-30T15:09:35+00:00"
+ "cree": "2026-12-30T15:09:35+00:00",
+ "creneau": {
+  "jour": "2027-01-01",
+  "heure": "21:00",
+  "date": "2027-01-01T20:00:00+00:00"
+ },
+ "metricool_id": 495690903,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-2543894807710120324",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool",
+ "controle": {
+  "date": "2026-12-31",
+  "par": "clips",
+  "note": "contrôlé et programmé (quota de janvier)"
+ }
 }
