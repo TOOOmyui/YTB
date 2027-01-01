@@ -1,467 +1,479 @@
 [
-  {
-    "id": "gta6-clips-20261123-squeezie-8bqom",
-    "jour": "2026-11-23",
-    "creneau": "21:00",
-    "date": "2026-11-23T20:00:00+00:00",
-    "login": "squeezie",
-    "titre": "Je te déconseille d'ouvrir cette porte ! — Squeezie sur GTA 6",
-    "metricool_id": 439142864
-  },
-  {
-    "id": "gta6-clips-20261123-michou-3fxtpn",
-    "jour": "2026-11-24",
-    "creneau": "12:30",
-    "date": "2026-11-24T11:30:00+00:00",
-    "login": "michou",
-    "titre": "Plan pour tuer le chasseur — Michou sur GTA 6",
-    "metricool_id": 439142901
-  },
-  {
-    "id": "gta6-clips-20261123-antoinedaniel-u0wkmi",
-    "jour": "2026-11-25",
-    "creneau": "12:30",
-    "date": "2026-11-25T11:30:00+00:00",
-    "login": "antoinedaniel",
-    "titre": "Saut en voiture « trust me bro » — AntoineDaniel sur GTA 6",
-    "metricool_id": 439957871,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261124-michou-j8iodb",
-    "jour": "2026-11-24",
-    "creneau": "18:00",
-    "date": "2026-11-24T18:00:00+01:00",
-    "login": "michou",
-    "titre": "Il règle enfin son compte au chasseur — Michou sur GTA 6",
-    "metricool_id": 440466893,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261124-samueletienne-k7xnjp",
-    "jour": "2026-11-24",
-    "creneau": "21:00",
-    "date": "2026-11-24T21:00:00+01:00",
-    "login": "samueletienne",
-    "titre": "Satané streamer IRL — Samuel Étienne sur GTA 6",
-    "metricool_id": 440467011,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261124-michou-pmhydx",
-    "jour": "2026-11-25",
-    "creneau": "09:30",
-    "date": "2026-11-25T09:30:00+01:00",
-    "login": "michou",
-    "titre": "Le bug de voiture le plus absurde — Michou sur GTA 6",
-    "metricool_id": 440479691,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261124-donatchottv--qmjj5",
-    "jour": "2026-11-25",
-    "creneau": "15:30",
-    "date": "2026-11-25T15:30:00+01:00",
-    "login": "donatchottv",
-    "titre": "Au bout de la 3e mort, il craque — Donatchottv sur GTA 6",
-    "metricool_id": 440479798,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261124-michou-d75lsf",
-    "jour": "2026-11-25",
-    "creneau": "18:00",
-    "date": "2026-11-25T18:00:00+01:00",
-    "login": "michou",
-    "titre": "Lucia pète un plomb sur la plage — Michou sur GTA 6",
-    "metricool_id": 440479931,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261124-antoinedaniel-dcl4py",
-    "jour": "2026-11-25",
-    "creneau": "21:00",
-    "date": "2026-11-25T21:00:00+01:00",
-    "login": "antoinedaniel",
-    "titre": "Paf le chien — AntoineDaniel sur GTA 6",
-    "metricool_id": 440480028,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261125-mistermv-gu90qu",
-    "jour": "2026-11-26",
-    "creneau": "12:30",
-    "date": "2026-11-26T12:30:00+01:00",
-    "login": "mistermv",
-    "titre": "Virée folle en bolide rose à Vice City — MisterMV sur GTA 6",
-    "metricool_id": 441361378,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261125-samueletienne-zxtmqs",
-    "jour": "2026-11-26",
-    "creneau": "09:30",
-    "date": "2026-11-26T09:30:00+01:00",
-    "login": "samueletienne",
-    "titre": "Atterrissage d'hélico en finesse — Samuel Étienne sur GTA 6",
-    "metricool_id": 441758729,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261129-antoinedaniel-c2bkmz",
-    "jour": "2026-12-01",
-    "creneau": "09:30",
-    "date": "2026-12-01T09:30:00+01:00",
-    "login": "antoinedaniel",
-    "titre": "Fusillade et « garde la monnaie » — AntoineDaniel sur GTA 6",
-    "metricool_id": 447297116,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261129-chowh1-ohfckb",
-    "jour": "2026-12-01",
-    "creneau": "12:30",
-    "date": "2026-12-01T12:30:00+01:00",
-    "login": "chowh1",
-    "titre": "Il rase les jardins en pick-up — Chowh1 sur GTA 6",
-    "metricool_id": 447297686,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261126-cocottee-af-e68",
-    "jour": "2026-12-01",
-    "creneau": "15:30",
-    "date": "2026-12-01T15:30:00+01:00",
-    "login": "cocottee_",
-    "titre": "Saut du haut de la tour sans parachute — Cocottee_ sur GTA 6",
-    "metricool_id": 447297731,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261128-chowh1-7ugod9",
-    "jour": "2026-12-01",
-    "creneau": "18:00",
-    "date": "2026-12-01T18:00:00+01:00",
-    "login": "chowh1",
-    "titre": "Tank contre hélico sur la base militaire — Chowh1 sur GTA 6",
-    "metricool_id": 447297759,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261126-hugodelire-5gmvlo",
-    "jour": "2026-12-01",
-    "creneau": "21:00",
-    "date": "2026-12-01T21:00:00+01:00",
-    "login": "hugodelire",
-    "titre": "« Tu descends, Lucia ? » — HugoDelire sur GTA 6",
-    "metricool_id": 447297786,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261129-chowh1-tl-rya",
-    "jour": "2026-12-02",
-    "creneau": "09:30",
-    "date": "2026-12-02T09:30:00+01:00",
-    "login": "chowh1",
-    "titre": "Éjection du jet à la dernière seconde — Chowh1 sur GTA 6",
-    "metricool_id": 447297829,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261127-domingo-ut7i4y",
-    "jour": "2026-12-02",
-    "creneau": "12:30",
-    "date": "2026-12-02T12:30:00+01:00",
-    "login": "domingo",
-    "titre": "Sa voiture finit plantée sur un poteau — Domingo sur GTA 6",
-    "metricool_id": 447297954,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261129-sackzi-pr8uw-",
-    "jour": "2026-12-02",
-    "creneau": "15:30",
-    "date": "2026-12-02T15:30:00+01:00",
-    "login": "sackzi",
-    "titre": "Un pas de trop en haut de la tour — Sackzi sur GTA 6",
-    "metricool_id": 447297996,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261130-anyme023-giyekt",
-    "jour": "2026-12-02",
-    "creneau": "18:00",
-    "date": "2026-12-02T18:00:00+01:00",
-    "login": "anyme023",
-    "titre": "Saut à moto raté, il retente sa chance — Anyme023 sur GTA 6",
-    "metricool_id": 448971286,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261130-chowh1-ln98gw",
-    "jour": "2026-12-02",
-    "creneau": "21:00",
-    "date": "2026-12-02T21:00:00+01:00",
-    "login": "chowh1",
-    "titre": "Il vole une moto de flic dans un parking — Chowh1 sur GTA 6",
-    "metricool_id": 448971309,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261204-bayonetta-tv-c-sj9t",
-    "jour": "2026-12-04",
-    "creneau": "09:30",
-    "date": "2026-12-04T09:30:00+01:00",
-    "login": "bayonetta_tv",
-    "titre": "Balade en trottinette qui finit mal — Bayonetta_TV sur GTA 6",
-    "metricool_id": 453707128,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261204-tonton-4cd45b",
-    "jour": "2026-12-04",
-    "creneau": "12:30",
-    "date": "2026-12-04T12:30:00+01:00",
-    "login": "tonton",
-    "titre": "Renversés par une voiture de police — Tonton sur GTA 6",
-    "metricool_id": 453707034,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261205-sir-thomas-jnwsch",
-    "jour": "2026-12-05",
-    "creneau": "09:30",
-    "date": "2026-12-05T09:30:00+01:00",
-    "login": "sir_thomas_",
-    "titre": "Mort sans avoir sauvegardé — Sir_Thomas_ sur GTA 6",
-    "metricool_id": 455144869,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261206-tonton-3d8dr5",
-    "jour": "2026-12-06",
-    "creneau": "15:30",
-    "date": "2026-12-06T15:30:00+01:00",
-    "login": "tonton",
-    "titre": "Un tigre surgit en plein casse — Tonton sur GTA 6",
-    "metricool_id": 456399576,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261206-etoiles-erf5ot",
-    "jour": "2026-12-06",
-    "creneau": "18:00",
-    "date": "2026-12-06T18:00:00+01:00",
-    "login": "etoiles",
-    "titre": "Un PNJ se bloque tout seul — Etoiles sur GTA 6",
-    "metricool_id": 456399602,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261208-sir-thomas-rkczav",
-    "jour": "2026-12-08",
-    "creneau": "09:30",
-    "date": "2026-12-08T08:30:00+00:00",
-    "login": "sir_thomas_",
-    "titre": "Dispute qui tourne à la baston — Sir_Thomas_ sur GTA 6",
-    "metricool_id": 458949050
-  },
-  {
-    "id": "gta6-clips-20261208-mastersnakou-lrdpoe",
-    "jour": "2026-12-09",
-    "creneau": "12:30",
-    "date": "2026-12-09T11:30:00+00:00",
-    "login": "mastersnakou",
-    "titre": "Un renard croisé au coin de la rue — MasterSnakou sur GTA 6",
-    "metricool_id": 460433127
-  },
-  {
-    "id": "gta6-clips-20261209-akcim31--nnxfb",
-    "jour": "2026-12-09",
-    "creneau": "15:30",
-    "date": "2026-12-09T14:30:00+00:00",
-    "login": "akcim31",
-    "titre": "Il sauve un alien en secret — AKCIM31 sur GTA 6",
-    "metricool_id": 460433147
-  },
-  {
-    "id": "gta6-clips-20261210-maurineribeiro-w2-1bj",
-    "jour": "2026-12-10",
-    "creneau": "09:30",
-    "date": "2026-12-10T08:30:00+00:00",
-    "login": "maurineribeiro",
-    "titre": "Virée en bateau depuis le ponton — MaurineRibeiro sur GTA 6",
-    "metricool_id": 461995244,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261209-altair-bzjaza",
-    "jour": "2026-12-10",
-    "creneau": "12:30",
-    "date": "2026-12-10T11:30:00+00:00",
-    "login": "altair",
-    "titre": "Conduite de nuit en vue FPS — Altair sur GTA 6",
-    "metricool_id": 461995267,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261230-alcapoutee-sohenk",
-    "jour": "2027-01-01",
-    "creneau": "09:30",
-    "date": "2027-01-01T08:30:00+00:00",
-    "login": "alcapoutee",
-    "titre": "Il fonce en SUV à travers les jardins — Alcapoutee sur GTA 6",
-    "metricool_id": 495690167,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261229-squeezie-dsunov",
-    "jour": "2027-01-01",
-    "creneau": "12:30",
-    "date": "2027-01-01T11:30:00+00:00",
-    "login": "squeezie",
-    "titre": "Soirée en boîte de nuit à Vice City — Squeezie sur GTA 6",
-    "metricool_id": 495690836,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261229-kandicabri-y6ixht",
-    "jour": "2027-01-01",
-    "creneau": "15:30",
-    "date": "2027-01-01T14:30:00+00:00",
-    "login": "kandicabri",
-    "titre": "Elle pousse les PNJ dans la piscine — KandiCabri sur GTA 6",
-    "metricool_id": 495690854,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261228-hortyunderscore-7gnvrr",
-    "jour": "2027-01-01",
-    "creneau": "18:00",
-    "date": "2027-01-01T17:00:00+00:00",
-    "login": "hortyunderscore",
-    "titre": "Un selfie avec Jason — HortyUnderscore sur GTA 6",
-    "metricool_id": 495690873,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261230-squeezie-xuwvv8",
-    "jour": "2027-01-01",
-    "creneau": "21:00",
-    "date": "2027-01-01T20:00:00+00:00",
-    "login": "squeezie",
-    "titre": "Balade à moto qui finit dans l'eau — Squeezie sur GTA 6",
-    "metricool_id": 495690903,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261230-yavanah-x0u-ta",
-    "jour": "2027-01-02",
-    "creneau": "09:30",
-    "date": "2027-01-02T08:30:00+00:00",
-    "login": "yavanah__",
-    "titre": "Bagarre générale en boîte de nuit — Yavanah__ sur GTA 6",
-    "metricool_id": 495690943,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261229-sackzi-vg5-wc",
-    "jour": "2027-01-02",
-    "creneau": "12:30",
-    "date": "2027-01-02T11:30:00+00:00",
-    "login": "sackzi",
-    "titre": "Jason enchaîne la presse à cuisses — Sackzi sur GTA 6",
-    "metricool_id": 495690967,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261229-babzzgg-uy33zk",
-    "jour": "2027-01-02",
-    "creneau": "15:30",
-    "date": "2027-01-02T14:30:00+00:00",
-    "login": "babzzgg",
-    "titre": "Il vole une supercar dans un garage — babzzgg sur GTA 6",
-    "metricool_id": 495690990,
-    "plateformes": [
-      "youtube"
-    ]
-  },
-  {
-    "id": "gta6-clips-20261231-alcapoutee-qw4p--",
-    "jour": "2027-01-02",
-    "creneau": "18:00",
-    "date": "2027-01-02T17:00:00+00:00",
-    "login": "alcapoutee",
-    "titre": "Freinage de justesse devant un camion — Alcapoutee sur GTA 6",
-    "metricool_id": 496157153,
-    "plateformes": [
-      "youtube"
-    ]
-  }
+ {
+  "id": "gta6-clips-20261123-squeezie-8bqom",
+  "jour": "2026-11-23",
+  "creneau": "21:00",
+  "date": "2026-11-23T20:00:00+00:00",
+  "login": "squeezie",
+  "titre": "Je te déconseille d'ouvrir cette porte ! — Squeezie sur GTA 6",
+  "metricool_id": 439142864
+ },
+ {
+  "id": "gta6-clips-20261123-michou-3fxtpn",
+  "jour": "2026-11-24",
+  "creneau": "12:30",
+  "date": "2026-11-24T11:30:00+00:00",
+  "login": "michou",
+  "titre": "Plan pour tuer le chasseur — Michou sur GTA 6",
+  "metricool_id": 439142901
+ },
+ {
+  "id": "gta6-clips-20261123-antoinedaniel-u0wkmi",
+  "jour": "2026-11-25",
+  "creneau": "12:30",
+  "date": "2026-11-25T11:30:00+00:00",
+  "login": "antoinedaniel",
+  "titre": "Saut en voiture « trust me bro » — AntoineDaniel sur GTA 6",
+  "metricool_id": 439957871,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261124-michou-j8iodb",
+  "jour": "2026-11-24",
+  "creneau": "18:00",
+  "date": "2026-11-24T18:00:00+01:00",
+  "login": "michou",
+  "titre": "Il règle enfin son compte au chasseur — Michou sur GTA 6",
+  "metricool_id": 440466893,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261124-samueletienne-k7xnjp",
+  "jour": "2026-11-24",
+  "creneau": "21:00",
+  "date": "2026-11-24T21:00:00+01:00",
+  "login": "samueletienne",
+  "titre": "Satané streamer IRL — Samuel Étienne sur GTA 6",
+  "metricool_id": 440467011,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261124-michou-pmhydx",
+  "jour": "2026-11-25",
+  "creneau": "09:30",
+  "date": "2026-11-25T09:30:00+01:00",
+  "login": "michou",
+  "titre": "Le bug de voiture le plus absurde — Michou sur GTA 6",
+  "metricool_id": 440479691,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261124-donatchottv--qmjj5",
+  "jour": "2026-11-25",
+  "creneau": "15:30",
+  "date": "2026-11-25T15:30:00+01:00",
+  "login": "donatchottv",
+  "titre": "Au bout de la 3e mort, il craque — Donatchottv sur GTA 6",
+  "metricool_id": 440479798,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261124-michou-d75lsf",
+  "jour": "2026-11-25",
+  "creneau": "18:00",
+  "date": "2026-11-25T18:00:00+01:00",
+  "login": "michou",
+  "titre": "Lucia pète un plomb sur la plage — Michou sur GTA 6",
+  "metricool_id": 440479931,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261124-antoinedaniel-dcl4py",
+  "jour": "2026-11-25",
+  "creneau": "21:00",
+  "date": "2026-11-25T21:00:00+01:00",
+  "login": "antoinedaniel",
+  "titre": "Paf le chien — AntoineDaniel sur GTA 6",
+  "metricool_id": 440480028,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261125-mistermv-gu90qu",
+  "jour": "2026-11-26",
+  "creneau": "12:30",
+  "date": "2026-11-26T12:30:00+01:00",
+  "login": "mistermv",
+  "titre": "Virée folle en bolide rose à Vice City — MisterMV sur GTA 6",
+  "metricool_id": 441361378,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261125-samueletienne-zxtmqs",
+  "jour": "2026-11-26",
+  "creneau": "09:30",
+  "date": "2026-11-26T09:30:00+01:00",
+  "login": "samueletienne",
+  "titre": "Atterrissage d'hélico en finesse — Samuel Étienne sur GTA 6",
+  "metricool_id": 441758729,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261129-antoinedaniel-c2bkmz",
+  "jour": "2026-12-01",
+  "creneau": "09:30",
+  "date": "2026-12-01T09:30:00+01:00",
+  "login": "antoinedaniel",
+  "titre": "Fusillade et « garde la monnaie » — AntoineDaniel sur GTA 6",
+  "metricool_id": 447297116,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261129-chowh1-ohfckb",
+  "jour": "2026-12-01",
+  "creneau": "12:30",
+  "date": "2026-12-01T12:30:00+01:00",
+  "login": "chowh1",
+  "titre": "Il rase les jardins en pick-up — Chowh1 sur GTA 6",
+  "metricool_id": 447297686,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261126-cocottee-af-e68",
+  "jour": "2026-12-01",
+  "creneau": "15:30",
+  "date": "2026-12-01T15:30:00+01:00",
+  "login": "cocottee_",
+  "titre": "Saut du haut de la tour sans parachute — Cocottee_ sur GTA 6",
+  "metricool_id": 447297731,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261128-chowh1-7ugod9",
+  "jour": "2026-12-01",
+  "creneau": "18:00",
+  "date": "2026-12-01T18:00:00+01:00",
+  "login": "chowh1",
+  "titre": "Tank contre hélico sur la base militaire — Chowh1 sur GTA 6",
+  "metricool_id": 447297759,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261126-hugodelire-5gmvlo",
+  "jour": "2026-12-01",
+  "creneau": "21:00",
+  "date": "2026-12-01T21:00:00+01:00",
+  "login": "hugodelire",
+  "titre": "« Tu descends, Lucia ? » — HugoDelire sur GTA 6",
+  "metricool_id": 447297786,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261129-chowh1-tl-rya",
+  "jour": "2026-12-02",
+  "creneau": "09:30",
+  "date": "2026-12-02T09:30:00+01:00",
+  "login": "chowh1",
+  "titre": "Éjection du jet à la dernière seconde — Chowh1 sur GTA 6",
+  "metricool_id": 447297829,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261127-domingo-ut7i4y",
+  "jour": "2026-12-02",
+  "creneau": "12:30",
+  "date": "2026-12-02T12:30:00+01:00",
+  "login": "domingo",
+  "titre": "Sa voiture finit plantée sur un poteau — Domingo sur GTA 6",
+  "metricool_id": 447297954,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261129-sackzi-pr8uw-",
+  "jour": "2026-12-02",
+  "creneau": "15:30",
+  "date": "2026-12-02T15:30:00+01:00",
+  "login": "sackzi",
+  "titre": "Un pas de trop en haut de la tour — Sackzi sur GTA 6",
+  "metricool_id": 447297996,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261130-anyme023-giyekt",
+  "jour": "2026-12-02",
+  "creneau": "18:00",
+  "date": "2026-12-02T18:00:00+01:00",
+  "login": "anyme023",
+  "titre": "Saut à moto raté, il retente sa chance — Anyme023 sur GTA 6",
+  "metricool_id": 448971286,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261130-chowh1-ln98gw",
+  "jour": "2026-12-02",
+  "creneau": "21:00",
+  "date": "2026-12-02T21:00:00+01:00",
+  "login": "chowh1",
+  "titre": "Il vole une moto de flic dans un parking — Chowh1 sur GTA 6",
+  "metricool_id": 448971309,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261204-bayonetta-tv-c-sj9t",
+  "jour": "2026-12-04",
+  "creneau": "09:30",
+  "date": "2026-12-04T09:30:00+01:00",
+  "login": "bayonetta_tv",
+  "titre": "Balade en trottinette qui finit mal — Bayonetta_TV sur GTA 6",
+  "metricool_id": 453707128,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261204-tonton-4cd45b",
+  "jour": "2026-12-04",
+  "creneau": "12:30",
+  "date": "2026-12-04T12:30:00+01:00",
+  "login": "tonton",
+  "titre": "Renversés par une voiture de police — Tonton sur GTA 6",
+  "metricool_id": 453707034,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261205-sir-thomas-jnwsch",
+  "jour": "2026-12-05",
+  "creneau": "09:30",
+  "date": "2026-12-05T09:30:00+01:00",
+  "login": "sir_thomas_",
+  "titre": "Mort sans avoir sauvegardé — Sir_Thomas_ sur GTA 6",
+  "metricool_id": 455144869,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261206-tonton-3d8dr5",
+  "jour": "2026-12-06",
+  "creneau": "15:30",
+  "date": "2026-12-06T15:30:00+01:00",
+  "login": "tonton",
+  "titre": "Un tigre surgit en plein casse — Tonton sur GTA 6",
+  "metricool_id": 456399576,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261206-etoiles-erf5ot",
+  "jour": "2026-12-06",
+  "creneau": "18:00",
+  "date": "2026-12-06T18:00:00+01:00",
+  "login": "etoiles",
+  "titre": "Un PNJ se bloque tout seul — Etoiles sur GTA 6",
+  "metricool_id": 456399602,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261208-sir-thomas-rkczav",
+  "jour": "2026-12-08",
+  "creneau": "09:30",
+  "date": "2026-12-08T08:30:00+00:00",
+  "login": "sir_thomas_",
+  "titre": "Dispute qui tourne à la baston — Sir_Thomas_ sur GTA 6",
+  "metricool_id": 458949050
+ },
+ {
+  "id": "gta6-clips-20261208-mastersnakou-lrdpoe",
+  "jour": "2026-12-09",
+  "creneau": "12:30",
+  "date": "2026-12-09T11:30:00+00:00",
+  "login": "mastersnakou",
+  "titre": "Un renard croisé au coin de la rue — MasterSnakou sur GTA 6",
+  "metricool_id": 460433127
+ },
+ {
+  "id": "gta6-clips-20261209-akcim31--nnxfb",
+  "jour": "2026-12-09",
+  "creneau": "15:30",
+  "date": "2026-12-09T14:30:00+00:00",
+  "login": "akcim31",
+  "titre": "Il sauve un alien en secret — AKCIM31 sur GTA 6",
+  "metricool_id": 460433147
+ },
+ {
+  "id": "gta6-clips-20261210-maurineribeiro-w2-1bj",
+  "jour": "2026-12-10",
+  "creneau": "09:30",
+  "date": "2026-12-10T08:30:00+00:00",
+  "login": "maurineribeiro",
+  "titre": "Virée en bateau depuis le ponton — MaurineRibeiro sur GTA 6",
+  "metricool_id": 461995244,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261209-altair-bzjaza",
+  "jour": "2026-12-10",
+  "creneau": "12:30",
+  "date": "2026-12-10T11:30:00+00:00",
+  "login": "altair",
+  "titre": "Conduite de nuit en vue FPS — Altair sur GTA 6",
+  "metricool_id": 461995267,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261230-alcapoutee-sohenk",
+  "jour": "2027-01-01",
+  "creneau": "09:30",
+  "date": "2027-01-01T08:30:00+00:00",
+  "login": "alcapoutee",
+  "titre": "Il fonce en SUV à travers les jardins — Alcapoutee sur GTA 6",
+  "metricool_id": 495690167,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261229-squeezie-dsunov",
+  "jour": "2027-01-01",
+  "creneau": "12:30",
+  "date": "2027-01-01T11:30:00+00:00",
+  "login": "squeezie",
+  "titre": "Soirée en boîte de nuit à Vice City — Squeezie sur GTA 6",
+  "metricool_id": 495690836,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261229-kandicabri-y6ixht",
+  "jour": "2027-01-01",
+  "creneau": "15:30",
+  "date": "2027-01-01T14:30:00+00:00",
+  "login": "kandicabri",
+  "titre": "Elle pousse les PNJ dans la piscine — KandiCabri sur GTA 6",
+  "metricool_id": 495690854,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261228-hortyunderscore-7gnvrr",
+  "jour": "2027-01-01",
+  "creneau": "18:00",
+  "date": "2027-01-01T17:00:00+00:00",
+  "login": "hortyunderscore",
+  "titre": "Un selfie avec Jason — HortyUnderscore sur GTA 6",
+  "metricool_id": 495690873,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261230-squeezie-xuwvv8",
+  "jour": "2027-01-01",
+  "creneau": "21:00",
+  "date": "2027-01-01T20:00:00+00:00",
+  "login": "squeezie",
+  "titre": "Balade à moto qui finit dans l'eau — Squeezie sur GTA 6",
+  "metricool_id": 495690903,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261230-yavanah-x0u-ta",
+  "jour": "2027-01-02",
+  "creneau": "09:30",
+  "date": "2027-01-02T08:30:00+00:00",
+  "login": "yavanah__",
+  "titre": "Bagarre générale en boîte de nuit — Yavanah__ sur GTA 6",
+  "metricool_id": 495690943,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261229-sackzi-vg5-wc",
+  "jour": "2027-01-02",
+  "creneau": "12:30",
+  "date": "2027-01-02T11:30:00+00:00",
+  "login": "sackzi",
+  "titre": "Jason enchaîne la presse à cuisses — Sackzi sur GTA 6",
+  "metricool_id": 495690967,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261229-babzzgg-uy33zk",
+  "jour": "2027-01-02",
+  "creneau": "15:30",
+  "date": "2027-01-02T14:30:00+00:00",
+  "login": "babzzgg",
+  "titre": "Il vole une supercar dans un garage — babzzgg sur GTA 6",
+  "metricool_id": 495690990,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261231-alcapoutee-qw4p--",
+  "jour": "2027-01-02",
+  "creneau": "18:00",
+  "date": "2027-01-02T17:00:00+00:00",
+  "login": "alcapoutee",
+  "titre": "Freinage de justesse devant un camion — Alcapoutee sur GTA 6",
+  "metricool_id": 496157153,
+  "plateformes": [
+   "youtube"
+  ]
+ },
+ {
+  "id": "gta6-clips-20261231-clara-doxal-giy4y",
+  "jour": "2027-01-02",
+  "creneau": "21:00",
+  "date": "2027-01-02T20:00:00+00:00",
+  "login": "clara_doxal",
+  "titre": "Virée en voiture dans Vice City — Clara_Doxal sur GTA 6",
+  "metricool_id": 497376932,
+  "plateformes": [
+   "youtube"
+  ]
+ }
 ]

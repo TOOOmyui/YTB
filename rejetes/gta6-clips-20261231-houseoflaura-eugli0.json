@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261231-houseoflaura-eugli0",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "rejetée",
  "clip": {
   "id": "RamshackleMoralWalrusRiPepperonis-evY5DmbyvleuGli0",
   "url": "https://www.twitch.tv/houseoflaura/clip/RamshackleMoralWalrusRiPepperonis-evY5DmbyvleuGli0",
@@ -41,5 +41,6 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-houseoflaura-eugli0.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-houseoflaura-eugli0.jpg",
- "cree": "2026-12-31T18:45:31+00:00"
+ "cree": "2026-12-31T18:45:31+00:00",
+ "motif": "pas de jeu à l'écran (facecam seule) et accroche illisible (titre de bot « WzBot CLIP | DAY 27… »)"
 }

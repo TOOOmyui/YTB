@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261231-clara-doxal-giy4y",
  "chaine": "gta6-clips",
- "statut": "montée",
+ "statut": "programmée",
  "clip": {
   "id": "AltruisticCorrectRavenBlargNaut-ibXmaHMRBYg_iY4Y",
   "url": "https://www.twitch.tv/clara_doxal/clip/AltruisticCorrectRavenBlargNaut-ibXmaHMRBYg_iY4Y",
@@ -21,7 +21,7 @@
   "sous_titres": 0,
   "facecam": false
  },
- "titre_youtube": "mais rien ne va ..... jusqu'au bout — Clara_Doxal sur GTA 6",
+ "titre_youtube": "Virée en voiture dans Vice City — Clara_Doxal sur GTA 6",
  "description": "Clara_Doxal en direct sur GTA 6.\n\nClip original : https://www.twitch.tv/clara_doxal/clip/AltruisticCorrectRavenBlargNaut-ibXmaHMRBYg_iY4Y\nChaîne Twitch : https://www.twitch.tv/clara_doxal\nCrédit : Clara_Doxal — tout le mérite du moment lui revient. Abonne-toi à sa chaîne Twitch.\nStreamer concerné et tu veux un retrait ou un autre crédit ? Écris en commentaire, c'est fait dans la journée.\n\n#GTA6 #Twitch #Shorts",
  "tags": [
   "GTA 6",
@@ -41,5 +41,16 @@
  "categorie": "GAMING",
  "url_video": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-clara-doxal-giy4y.mp4",
  "url_couverture": "https://github.com/TOOOmyui/YTB/releases/download/clips-20261231/gta6-clips-20261231-clara-doxal-giy4y.jpg",
- "cree": "2026-12-31T18:45:31+00:00"
+ "cree": "2026-12-31T18:45:31+00:00",
+ "creneau": {
+  "jour": "2027-01-02",
+  "heure": "21:00",
+  "date": "2027-01-02T20:00:00+00:00"
+ },
+ "metricool_id": 497376932,
+ "metricool_post": "https://app.metricool.com/planner/calendar?blogId=7683914&openWithPostUuid=-1672763155141541631",
+ "plateformes": [
+  "youtube"
+ ],
+ "fournisseur": "metricool"
 }
