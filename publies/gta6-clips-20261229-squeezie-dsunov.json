@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261229-squeezie-dsunov",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
   "url": "https://www.twitch.tv/squeezie/clip/AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
@@ -57,5 +57,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2027-01-01T12:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/M0BVSYV59mk",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
