@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261228-hortyunderscore-7gnvrr",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
   "url": "https://www.twitch.tv/hortyunderscore/clip/WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
@@ -57,5 +57,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2027-01-01T18:00:00+01:00",
+  "url": "https://www.youtube.com/shorts/-fjED8KA8Qc",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }

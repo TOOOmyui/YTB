@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261230-squeezie-xuwvv8",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "validée",
  "clip": {
   "id": "FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8",
   "url": "https://www.twitch.tv/squeezie/clip/FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8",
@@ -57,5 +57,6 @@
   "date": "2026-12-31",
   "par": "clips",
   "note": "contrôlé et programmé (quota de janvier)"
- }
+ },
+ "erreur": "Metricool 01/01 21:00 : offre gratuite limitée temporairement à 4 vidéos YouTube par mois — à publier à la main"
 }

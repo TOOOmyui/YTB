@@ -1,7 +1,7 @@
 {
  "id": "gta6-clips-20261229-kandicabri-y6ixht",
  "chaine": "gta6-clips",
- "statut": "programmée",
+ "statut": "publiée",
  "clip": {
   "id": "GorgeousSneakyBarracudaCurseLit-67VazX3-Iiy6Ixht",
   "url": "https://www.twitch.tv/kandicabri/clip/GorgeousSneakyBarracudaCurseLit-67VazX3-Iiy6Ixht",
@@ -57,5 +57,13 @@
  "plateformes": [
   "youtube"
  ],
- "fournisseur": "metricool"
+ "fournisseur": "metricool",
+ "publication": {
+  "date": "2027-01-01T15:30:00+01:00",
+  "url": "https://www.youtube.com/shorts/079Q35Ththg",
+  "plateformes": [
+   "youtube"
+  ],
+  "fournisseur": "metricool"
+ }
 }
